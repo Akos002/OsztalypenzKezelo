@@ -1,0 +1,51 @@
+﻿<Window x:Class="OsztáaypenzKezelo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OsztáaypenzKezelo"
+        mc:Ignorable="d"
+        Title="Osztálypénz Kezelő" Height="450" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="41*"/>
+            <RowDefinition Height="5*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBox x:Name="nev" Grid.Column="0" Grid.ColumnSpan="2"
+        FontSize="24" Margin="0,0,10,0" VerticalAlignment="Center" Height="34"/>
+
+        <TextBox x:Name="penz" Grid.Column="2" Grid.ColumnSpan="2"
+        FontSize="24" Margin="0,0,10,0" VerticalAlignment="Center" Height="34"/>
+
+        <Button x:Name="addBtn"
+        Content="Hozzáadás" Grid.Row="1" Grid.Column="0" FontSize="18" Margin="0,0,10,10"
+        Click="addBtn_Click"/>
+
+        <Button x:Name="deleteBtn"
+Content="CE" Grid.Row="1" Grid.Column="1" FontSize="18" Margin="0,0,10,10"
+Click="deleteBtn_Click"/>
+
+        <Button x:Name="listDeleteBtn"
+Content="C" Grid.Row="1" Grid.Column="2" FontSize="18" Margin="0,0,10,10"
+Click="listDeleteBtn_Click"/>
+
+        <Button x:Name="selectDeleteBtn"
+Content="Kijelölt törlése" Grid.Row="1" Grid.Column="3" FontSize="18" Margin="0,0,10,10"
+Click="selectDeleteBtn_Click"/>
+
+        <ListBox x:Name="list" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="4" Grid.RowSpan="2" FontSize="16" Margin="0,0,0,10"/>
+
+        <TextBlock x:Name="osszeg" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="4" FontSize="24"/>
+    </Grid>
+
+</Window>
